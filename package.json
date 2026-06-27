@@ -1,0 +1,49 @@
+{
+  "name": "rent-tracker-pro",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:socket": "node server.js",
+    "dev:analyst": "./.venv/bin/streamlit run ai_data_analyst.py",
+    "dev": "node server.js",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "dev:next": "next dev",
+    "start-all": "./start_rentiva.command"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@headlessui/react": "^1.7.17",
+    "bullmq": "^5.70.4",
+    "clsx": "^2.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "firebase": "^12.10.0",
+    "firebase-admin": "^13.7.0",
+    "groq-sdk": "^1.1.2",
+    "http-proxy-middleware": "^3.0.5",
+    "ioredis": "^5.10.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.294.0",
+    "next": "14.0.0",
+    "razorpay": "^2.9.6",
+    "react": "^18",
+    "react-dom": "^18",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.0",
+    "postcss": "^8",
+    "socket.io-client": "^4.7.2",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5"
+  }
+}
