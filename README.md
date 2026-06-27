@@ -1,174 +1,500 @@
-# Rentiva.ai - AI-Powered Property Management
+# 🏠 RENTIVA.ai
 
-A modern, responsive property management application built with Next.js and Tailwind CSS that helps landlords efficiently manage rental properties, generate payment slips, and track payments with AI-powered insights.
+<div align="center">
 
-## 🚀 Features
+### 🚀 AI-Powered Property Management & Rent Intelligence Platform
 
-### ✅ Completed Features
+*Transforming traditional rent management into an intelligent, automated, and data-driven ecosystem.*
 
-- **Dynamic Tenant Management**: Replace generic unit numbers with personalized tenant names (Ankita, Radhika, Arnabh)
-- **Comprehensive Charge Management**: 
-  - Electricity charges with automatic calculation
-  - Optional water supply charges with customizable rates
-  - Additional "other charges" field with rate per unit
-- **Dynamic Tenant Addition**: Add unlimited tenant cards (4th, 5th, etc.) as needed
-- **Smart Slip Generation**: Generate professional payment receipts including all charges
-- **Responsive Design**: Fully mobile-responsive UI using Tailwind CSS
-- **Modern UI/UX**: Beautiful gradient designs, smooth animations, and intuitive interface
-- **Data Persistence**: Local storage integration for saving tenant data and payment records
-- **Dark Mode Support**: Toggle between light and dark themes
-- **Real-time Calculations**: Automatic total calculations as you type
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=nextdotjs)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge\&logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript)](https://www.typescriptlang.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)](https://firebase.google.com/)
+[![Vercel](https://img.shields.io/badge/Deployed-Vercel-black?style=for-the-badge\&logo=vercel)](https://vercel.com/)
 
-### 🎯 Key Improvements Made
+### 🌐 Live Demo
 
-1. **Tenant Personalization**: Changed from "Unit 1, 2, 3" to "Ankita, Radhika, Arnabh" with their respective units
-2. **Enhanced Charge Fields**: Added water supply and other charges with rate per unit inputs for all cards
-3. **Dynamic Card Management**: Ability to add/remove tenant cards dynamically
-4. **Updated Slip Generation**: All new fields are included in generated slips
-5. **Responsive UI**: Complete redesign with Tailwind CSS for better mobile experience
-6. **Modern Architecture**: Migrated from static HTML to dynamic Next.js application
+https://rentiva-ai.vercel.app
 
-## 🛠️ Tech Stack
+### 📂 Repository
 
-- **Frontend**: Next.js 14, React 18, TypeScript
-- **Styling**: Tailwind CSS with custom gradient designs
-- **Icons**: Lucide React
-- **State Management**: React Hooks with Local Storage
-- **Build Tool**: Next.js with TypeScript support
+https://github.com/adrika-mandal-tech/rentiva-ai
 
-## 📦 Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd "RENT Tracker_Project"
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Run the development server**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open your browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
-
-## 🎮 Usage
-
-### Main Application (`/`)
-- **Generate Slips Tab**: Manage tenant payments and generate receipts
-- **Tenants Tab**: View and manage all tenants
-- **Payment Records Tab**: Track payment history
-
-### Landing Page (`/landing`)
-- Modern marketing page with AI assistant demo
-- Feature showcase and dashboard preview
-- Responsive design with smooth animations
-
-## 📋 How to Use
-
-### Adding a New Tenant
-1. Click the "Add Tenant" button
-2. Enter tenant details (name, unit description)
-3. Fill in rent amount and other charges as needed
-4. The new tenant card will be added automatically
-
-### Generating Payment Slips
-1. Fill in current and previous meter readings
-2. Enter monthly rent amount
-3. Add optional water charges (units consumed × rate per unit)
-4. Add optional other charges (units × rate per unit)
-5. Total is calculated automatically
-6. Click "Save Record" to store or "Print" to generate receipt
-
-### Managing Tenants
-- View all tenants in the Tenants dashboard
-- Edit tenant information
-- Delete tenants (only for dynamically added ones)
-- Track payment status
-
-## 🎨 Design Features
-
-- **Gradient Themes**: Beautiful pink-to-purple gradients throughout
-- **Responsive Grid**: Adapts from 1 to 4 columns based on screen size
-- **Smooth Animations**: Hover effects, transitions, and micro-interactions
-- **Dark Mode**: Toggle between light and dark themes
-- **Card-based Layout**: Clean, modern card design for each tenant
-
-## 🔧 Configuration
-
-### Electricity Rate
-The electricity rate is set to ₹10 per unit by default. To change this, modify the `ELECTRICITY_RATE` constant in `app/page.tsx`.
-
-### Customization
-- Colors and themes can be customized in `tailwind.config.js`
-- Additional tenant fields can be added to the `Tenant` interface
-- UI components are modular and can be easily extended
-
-## 📱 Mobile Responsiveness
-
-The application is fully responsive and works seamlessly on:
-- Desktop (1200px+): 4-column grid
-- Tablet (768px-1199px): 2-column grid  
-- Mobile (<768px): Single column layout
-
-## 💾 Data Storage
-
-All data is stored locally in the browser:
-- Tenant information: `localStorage.getItem('tenants')`
-- Payment records: `localStorage.getItem('rentRecords')`
-- Theme preference: `localStorage.getItem('theme')`
-
-## 🚀 Deployment
-
-### Build for Production
-```bash
-npm run build
-npm start
-```
-
-### Vercel (Recommended)
-1. Push code to GitHub
-2. Connect repository to Vercel
-3. Deploy automatically
-
-### Other Platforms
-The application can be deployed to any platform supporting Next.js:
-- Netlify
-- AWS Amplify
-- DigitalOcean App Platform
-- Railway
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🆘 Support
-
-If you encounter any issues or have questions:
-1. Check the existing issues in the repository
-2. Create a new issue with detailed description
-3. Include screenshots if applicable
-
-## 🔄 Migration from HTML Version
-
-If you're migrating from the original HTML version:
-1. All existing data in localStorage will be preserved
-2. The new version includes enhanced features and better UX
-3. Bookmarks to `index.html` should be updated to the root URL
+</div>
 
 ---
 
-**Built with ❤️ for property managers who want to modernize their rental business.**
+# 📖 Overview
+
+RENTIVA.ai is an AI-powered property management platform designed to simplify and automate rental operations for landlords, PG owners, property managers, and tenants.
+
+The platform centralizes rent tracking, digital documentation, payment management, tenant communication, analytics, and AI-powered decision support into a single intelligent ecosystem.
+
+Instead of relying on spreadsheets, physical registers, messaging apps, and manual calculations, users can manage their complete rental workflow through a modern web application.
+
+---
+
+# 🚨 Problem Statement
+
+The rental ecosystem remains heavily dependent on manual processes.
+
+Common challenges include:
+
+* Lack of transparent payment history
+* Missing or delayed rent receipts
+* Manual documentation and agreements
+* Fragmented communication channels
+* Absence of analytical insights
+* Inefficient payment tracking
+* Poor record maintenance
+
+These issues often lead to:
+
+* Financial disputes
+* Documentation errors
+* Operational inefficiencies
+* Poor tenant-owner experience
+
+RENTIVA.ai addresses these challenges through automation, AI integration, and centralized management.
+
+---
+
+# 🎯 Objectives
+
+The primary goal of RENTIVA.ai is to provide:
+
+* Secure role-based rental management
+* Automated rent tracking
+* AI-assisted document generation
+* Intelligent rental analytics
+* Integrated payment processing
+* Real-time communication
+* Digital record management
+* Smart reminders and notifications
+
+---
+
+# ✨ Key Features
+
+## 🔐 Authentication & Access Control
+
+* Role-Based Authentication
+* Owner Dashboard
+* Tenant Dashboard
+* Firebase Authentication
+* Secure Session Management
+
+---
+
+## 🏠 Property & Tenant Management
+
+* Add and Manage Properties
+* Tenant Record Management
+* Dynamic Tenant Profiles
+* Rent Assignment
+* Occupancy Tracking
+* Digital Record Maintenance
+
+---
+
+## 💳 Smart Payment Management
+
+### Payment Gateways
+
+* Razorpay Integration
+* Cashfree Integration
+
+### Payment Features
+
+* Rent Collection
+* Automated Receipts
+* Transaction Verification
+* Payment Tracking
+* Payment History
+
+---
+
+## 📄 AI Document Generation
+
+Generate documents instantly using AI:
+
+* Rental Agreements
+* Rent Receipts
+* Payment Slips
+* Legal Notices
+* Property Documents
+
+---
+
+## 📊 AI-Powered Data Analyst Agent
+
+One of the most powerful modules of RENTIVA.ai.
+
+Users can:
+
+### Upload Datasets
+
+* CSV Files
+* Property Data
+* Rental Market Data
+
+### AI Analysis
+
+* Exploratory Data Analysis
+* Trend Detection
+* Statistical Summaries
+* Visual Analytics
+* Automated Insights
+
+### Natural Language Querying
+
+Example:
+
+> "Which location has the highest average rent?"
+
+> "Show rental trends for the last year."
+
+> "Which property generates maximum revenue?"
+
+The AI Agent processes datasets and generates meaningful business insights.
+
+---
+
+## 📈 Dashboard & Analytics
+
+Interactive dashboards provide:
+
+* Rent Collection Reports
+* Revenue Insights
+* Tenant Statistics
+* Occupancy Analytics
+* Payment Trends
+* Property Performance Metrics
+
+---
+
+## 💬 Real-Time Communication
+
+Built-in communication system:
+
+* Owner ↔ Tenant Chat
+* Instant Notifications
+* Payment Updates
+* Rent Reminders
+* Communication History
+
+---
+
+## 🔔 Smart Reminder System
+
+Automated alerts for:
+
+* Rent Due Dates
+* Overdue Payments
+* Agreement Renewals
+* Important Notifications
+
+---
+
+# 🤖 AI Architecture
+
+RENTIVA.ai integrates multiple AI systems to automate decision-making and document workflows.
+
+```text
+User Request
+      │
+      ▼
+Intent Processing
+      │
+      ▼
+AI Routing Layer
+      │
+ ┌────┼────┐
+ │    │    │
+ ▼    ▼    ▼
+Gemini  Groq  OpenAI
+ │
+ ▼
+Python Analytics Engine
+ │
+ ▼
+Charts + Insights + Reports
+ │
+ ▼
+Dashboard Visualization
+```
+
+---
+
+# 🧠 Agentic AI Workflow
+
+```text
+Dataset Upload
+      │
+      ▼
+Data Validation
+      │
+      ▼
+Automated Processing
+      │
+      ▼
+AI Insight Generation
+      │
+      ▼
+Visualization Engine
+      │
+      ▼
+Business Recommendations
+```
+
+---
+
+# 🏗️ System Architecture
+
+```text
+Frontend (Next.js)
+        │
+        ▼
+Express Backend
+        │
+ ┌──────┼─────────┐
+ │      │         │
+ ▼      ▼         ▼
+Firebase  AI APIs  Payment Gateways
+ │        │          │
+ ▼        ▼          ▼
+Firestore Gemini  Razorpay
+           Groq    Cashfree
+           OpenAI
+```
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+* Next.js 14
+* React 18
+* TypeScript
+* JavaScript
+* HTML5
+* Tailwind CSS
+
+## Backend
+
+* Node.js
+* Express.js
+* REST APIs
+* Socket.IO
+
+## AI & Data Analytics
+
+* Google Gemini
+* OpenAI
+* Groq
+* Python
+* Pandas
+* Streamlit
+* Scikit-Learn
+* Matplotlib & Seaborne
+
+## Database & Cloud
+
+* Firebase Authentication
+* Firestore Database
+* Firebase Services
+
+## Payment Gateways
+
+* Razorpay
+* Cashfree
+
+## Deployment & DevOps
+
+* Vercel
+* GitHub
+* Git
+* npm
+
+## Development Tools
+
+* VS Code
+* Postman
+* Firebase Console
+
+---
+
+# 📂 Project Structure
+
+```bash
+RENTIVA.ai
+│
+├── app/
+├── routes/
+├── services/
+├── middleware/
+├── socket/
+├── public/
+├── context/
+├── lib/
+│
+├── server.js
+├── backend_server.py
+├── package.json
+├── firebase.json
+└── vercel.json
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/adrika-mandal-tech/rentiva-ai.git
+```
+
+Move into project directory:
+
+```bash
+cd rentiva-ai
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+Build project:
+
+```bash
+npm run build
+```
+
+Start production server:
+
+```bash
+npm start
+```
+
+---
+
+# 🔑 Environment Variables
+
+Create a `.env` file and configure:
+
+```env
+FIREBASE_API_KEY=
+FIREBASE_PROJECT_ID=
+FIREBASE_AUTH_DOMAIN=
+
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+
+CASHFREE_APP_ID=
+CASHFREE_SECRET_KEY=
+
+OPENAI_API_KEY=
+GEMINI_API_KEY=
+GROQ_API_KEY=
+```
+
+---
+
+# 🚀 Deployment
+
+### Frontend
+
+* Vercel
+
+### Backend
+
+* Express.js Server
+* Python Analytics Engine
+
+### Database
+
+* Firebase Firestore
+
+---
+
+# 📌 Applications
+
+RENTIVA.ai can be used by:
+
+* Individual Landlords
+* PG Owners
+* Co-Living Spaces
+* Student Accommodation Providers
+* Property Managers
+* Small Real Estate Businesses
+
+---
+
+# 🔮 Future Scope
+
+Planned enhancements include:
+
+* AI-Based Rental Forecasting
+* Tenant Risk Scoring
+* Mobile Application
+* Multi-Language Support
+* Tax Report Generation
+* Blockchain Rental Agreements
+* Enterprise Multi-Property Management
+* Government Portal Integration
+
+---
+
+# 👩‍💻 Author
+
+## Adrika Mandal
+
+B.Tech CSE (Data Science & Artificial Intelligence)
+
+SRM University Delhi-NCR
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/adrika-mandal-753226246/
+
+🔗 GitHub:
+https://github.com/adrika-mandal-tech
+
+---
+
+# ⭐ Project Highlights
+
+✅ AI-Powered Rent Management
+
+✅ AI Data Analyst Agent
+
+✅ Automated Document Generation
+
+✅ Integrated Payment Gateways
+
+✅ Real-Time Communication
+
+✅ Intelligent Dashboard Analytics
+
+✅ Secure Role-Based Access
+
+✅ Cloud-Based Architecture
+
+---
+
+<div align="center">
+
+### 🚀 Built to modernize rental management through AI, automation, and intelligent analytics.
+
+**RENTIVA.ai — The Intelligent Operating System for Rental Management**
+
+</div>
