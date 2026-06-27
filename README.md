@@ -292,8 +292,10 @@ Firestore Gemini  Razorpay
 
 * Google Gemini
 * OpenAI
-* Groq
-* Python
+* Groq Llama 3.3 70b
+* Python 3
+* Flask
+* Numpy, Scipy, Statsmodels
 * Pandas
 * Streamlit
 * Scikit-Learn
@@ -302,7 +304,7 @@ Firestore Gemini  Razorpay
 ## Database & Cloud
 
 * Firebase Authentication
-* Firestore Database
+* Firestore Database and Redis
 * Firebase Services
 
 ## Payment Gateways
