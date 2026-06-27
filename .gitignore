@@ -1,4 +1,21 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Secrets
+rzp-key.csv
+
+# User uploads
+public/uploads/
+
+# Local environment
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# Next.js
+.next/
+
+# Node
+node_modules/# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
 node_modules
