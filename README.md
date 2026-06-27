@@ -1,4 +1,4 @@
-# RentMate Pro - AI-Powered Property Management
+# Rentiva.ai - AI-Powered Property Management
 
 A modern, responsive property management application built with Next.js and Tailwind CSS that helps landlords efficiently manage rental properties, generate payment slips, and track payments with AI-powered insights.
 
